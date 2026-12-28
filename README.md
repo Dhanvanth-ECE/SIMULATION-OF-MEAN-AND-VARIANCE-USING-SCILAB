@@ -33,7 +33,8 @@ mean and variance of the computed function values.
 
 # OUTPUT
 
-![Uploading image.png…]()
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/ef058648-ae8b-4e65-a1ca-e46a9f2b4e30" />
+
 
 
 
